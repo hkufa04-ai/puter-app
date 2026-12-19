@@ -10,7 +10,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v3
-      - run: unzip -o project-puter.zip -d .
+      - run: unzip -o project-puter2.zip -d .
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
